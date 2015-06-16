@@ -5,8 +5,8 @@ Call for papers
 <p style="text-align: justify;">Healthcare Informatics: An International Journal is a quarterly open access peer-reviewed journal that Publishes articles which contribute new results in all areas  of the health care.</p>
 <p style="text-align: justify;">The journal focuses on all of aspect in theory, practices, and applications of Digital Health Records, Knowledge Engineering in Health, E-Health Information,  and Information Management in healthcare, Bio-Medical Expert Systems, ICT in health promotion and related topics. Original contributions are solicited on  topics covered under the broad areas such as (but not limited to) listed below:</p>
 Topics of Interest
-
-•Electronic health records
+<ul>
+	<li>•Electronic health records
 •Knowledge engineering
 •E-Health Information
 •Information Management in healthcare
@@ -39,8 +39,8 @@ Topics of Interest
 •Home-based eHealth
 •Health Management Issues
 •Health Research
-•Health Economics Issues
-
+•Health Economics Issues</li>
+</ul>
 Paper Submission
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: hiijjournal@yahoo.com (or) hiijjournal@airccse.org Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 Important Dates
