@@ -45,9 +45,9 @@
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: hiijjournal@yahoo.com (or) hiijjournal@airccse.org Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 Important Dates
 <ul>
-	<li>Submission Deadline : June 28, 2015</li>
-	<li>Notification             : July 23, 2015</li>
-	<li>Final Manuscript Due : August 07, 2015</li>
+	<li>Submission Deadline : July 14, 2015</li>
+	<li>Notification             : August 14, 2015</li>
+	<li>Final Manuscript Due : August 21, 2015</li>
 	<li>Publication Date : Determined by the Editor-in-Chief</li>
 </ul>
 &nbsp;
